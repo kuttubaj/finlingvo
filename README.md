@@ -1,27 +1,37 @@
 # FinLingvo
 
-FinLingvo is a demo MVP concept prototype for learning business and financial literacy through a Business City simulation.
+FinLingvo is an interactive financial literacy prototype. Learners explore a business city and practice everyday finance through short cases on banking, retail, business operations, and investing.
 
-The core idea: a user develops a business city by entering buildings, completing missions, and growing capital, reputation, and level. Each building represents a learning module, while missions are short practical business cases.
+<details>
+<summary>Project screenshot</summary>
 
-## Why It Is Not Duolingo-Style
+![Preview](./screenshot.png)
 
-FinLingvo avoids the familiar language-learning path pattern: no vertical lesson road, no round lesson nodes, no hearts or lives, and no cartoon green visual language. The experience is designed as a modern dark business simulator with city buildings, module cards, mission cases, capital, and reputation.
+</details>
 
-## Screens
+## Tech Stack
 
-- HomePage: Business City overview, user stats, building cards, and today's mission.
-- BankPage: Bank building module with progress and mission cards.
-- MissionPage: Business case with expenses, answer choices, and feedback.
-- ResultPage: Success state with formula explanation and business rewards.
+![React](https://img.shields.io/badge/React-24283B?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-24283B?style=flat-square&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-24283B?style=flat-square&logo=javascript&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-24283B?style=flat-square&logo=css&logoColor=white)
 
-## Run Locally
+## Features & Architecture
+
+- Follow the learning path from the city map to a module, solve a case, and review the reasoning behind the answer.
+- Track in-app capital, reputation, levels, and study streaks. Progress and preferences are saved in the current browser.
+- Switch between Kyrgyz, Russian, and English, and between light and dark themes.
+- `src/pages/` holds the learning screens, `src/data/mockData.js` defines sample missions, and `src/i18n/translations.js` holds interface translations. The sign-in flow is a browser-only simulation. Use sample details to try it.
+
+## Installation & Run
+
+Requires Node.js 20.19+ on the 20.x line or Node.js 22.12+ and npm.
 
 ```bash
-npm install
+git clone https://github.com/kuttubaj/finlingvo.git
+cd finlingvo
+npm ci
 npm run dev
 ```
 
-## Notes
-
-This is a frontend-only demo MVP built with React, Vite, JavaScript, and regular CSS. It has no backend, no authentication, no database, and no production data storage.
+Open [http://localhost:5173](http://localhost:5173). For a production preview, run `npm run build` followed by `npm run preview`.
